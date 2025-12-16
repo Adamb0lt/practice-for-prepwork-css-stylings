@@ -1,37 +1,34 @@
 h1 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    text-decoration: ;
-    color: ;
-    background-color: ;
+    /* need to center the title */
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333
 }
 
 h2 {
-    font-size: ;
-    font-family: ;
-    padding: ;
-    margin: ;
-    font-weight: ;
-    color: ;
-    background-color: ;
+    /* italicize this */
+    font-size: 1em;
+    font-family: 600 ;
+    margin-bottom: 15px ;
+    color:#667 ;
+
 }
 
 p {
-    font-family: ;
-    font-size: ;
-    padding: ;
-    margin: ;
-    color: ;
-    background-color: ;
+    /* keep preface italicized but rest of paragraph the same */
+    font-size: 1em ;
+    line-height: 1.6;
+    margin-bottom: 15px ;
+    color: #667 ;
+
 }
 
 .logo {
+    /* add the logo at the top before the h1 element */
     background-size: cover;
-    background-image: url();
-    background-color: ;
-    height: ;
-    width: ;
+    background-image: url("https://appacademy.github.io/styleguide/assets/logo/logo-emblem-black-1000.png");
+    height: auto ;
+    width: 150px;
+    max-width: 200px
 }
